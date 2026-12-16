@@ -21,4 +21,14 @@ app.get("/health", (req, res) => {
     });
 });
 
+
+// API information route
+app.get("/api/info", (req, res) => {
+    res.status(200).json({
+        name: "DevOps Node API",
+        version: "1.0.0",
+        environment: process.env.NODE_ENV || "development"
+    });
+});
+
 module.exports = app;
