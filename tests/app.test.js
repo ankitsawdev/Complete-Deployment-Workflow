@@ -42,6 +42,3 @@ test("GET /api/info should return API information", async () => {
 });
 
 
-test("CI failure verification", () => {
-    assert.strictEqual(1, 2);
-});
