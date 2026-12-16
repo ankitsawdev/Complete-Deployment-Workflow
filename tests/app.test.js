@@ -31,3 +31,12 @@ test("GET /health should return UP status", async () => {
     assert.strictEqual(response.status, 200);
     assert.strictEqual(data.status, "UP");
 });
+
+test("GET /api/info should return API information", async () => {
+    const response = await fetch(`http://localhost:${PORT}/api/info`);
+    const data = await response.json();
+
+    assert.strictEqual(response.status, 200);
+    assert.strictEqual(data.name, "DevOps Node API");
+    assert.strictEqual(data.version, "1.0.0");
+});
