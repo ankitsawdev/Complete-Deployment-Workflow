@@ -40,3 +40,8 @@ test("GET /api/info should return API information", async () => {
     assert.strictEqual(data.name, "DevOps Node API");
     assert.strictEqual(data.version, "1.0.0");
 });
+
+
+test("CI failure verification", () => {
+    assert.strictEqual(1, 2);
+});
